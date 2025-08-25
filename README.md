@@ -1,13 +1,50 @@
-# React + Vite
+# 🎥 Content Creators App  
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is my **Pre-Work Project** submission for the **CodePath Development Course**.  
+The app showcases some of my favorite content creators and allows users to perform full **CRUD (Create, Read, Update, Delete)** operations.  
 
-Currently, two official plugins are available:
+Built with **React**, this project demonstrates skills in component structure, routing, API integration, and async/await calls.  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 🚀 Features  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# creatorverse
+✅ Display at least **five content creators** on the homepage  
+✅ Each creator includes:  
+- Name  
+- URL (link to their channel/page)  
+- Short description  
+- Optional image  
+
+✅ Click a creator to visit their **details page** with a unique URL  
+✅ **Add new creators** by entering name, URL, and description  
+✅ **Edit existing creators** to update their info  
+✅ **Delete creators** from the list  
+✅ API calls handled with **async/await** using Fetch or Axios  
+
+---
+
+## 🛠️ Tech Stack  
+
+- **Frontend Framework:** React  
+- **Styling:** PicoCSS (optional) / Custom CSS  
+- **API:** Local JSON / Mock API / In-memory store  
+- **Routing:** React Router  
+
+---
+
+## 📂 Project Structure  
+
+```bash
+src/
+├── components/
+│   ├── CreatorCard.jsx       # Card view for each creator
+├── pages/
+│   ├── HomePage.jsx          # Homepage with creators list
+│   ├── CreatorDetails.jsx    # Details page for each creator
+│   ├── AddCreator.jsx        # Add/Update page for each creator
+│   ├── ViewCreator.jsx       # View page for each creator
+│   └── NotFound.jsx          # Fallback for invalid routes
+├── App.jsx                   # Main app with routes
+├── api.js                    # API methods (fetch/axios)
+└── index.js                  # Entry point
